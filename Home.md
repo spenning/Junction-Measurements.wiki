@@ -1,11 +1,11 @@
-# PN Junction Equations
-![PN Equations](https://github.com/spenning/Junction-Measurements/blob/master/mathcad_model/parameter%20calculations%201.PNG)
-
 # Measuring the forward region
-
 ## The measurement circuit
 
 ![](https://github.com/spenning/Junction-Measurements/blob/master/circuit/measurement%20circuit2.PNG)
+
+## PN Junction Equations
+
+![PN Equations](https://github.com/spenning/Junction-Measurements/blob/master/mathcad_model/parameter%20calculations%201.PNG)
 
 ## Calculating the junction temperature
 
