@@ -11,5 +11,8 @@
 ## Measurements
 [1N4148-1](https://github.com/spenning/Junction-Measurements/wiki/1N4148-1)
 
+## Building stuff
+[Heatsinks on small packages](https://github.com/spenning/Junction-Measurements/wiki/Building-things)
+
 ## Saturation current
 [Saturation current model](https://github.com/spenning/Junction-Measurements/wiki/Saturation-current-model)
