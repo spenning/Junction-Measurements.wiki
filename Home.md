@@ -7,3 +7,6 @@
 ## Calculating the junction temperature
 
 ![](https://github.com/spenning/Junction-Measurements/blob/master/circuit/thermal_circuit.jpg)
+
+## Measurements
+[1N4148-1](https://github.com/spenning/Junction-Measurements/wiki/1N4148-1)
