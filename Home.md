@@ -2,7 +2,7 @@
 
 ## The measurement circuit
 
-![](https://github.com/spenning/Junction-Measurements/blob/master/circuit/measurement%20circuit.PNG)
+![](https://github.com/spenning/Junction-Measurements/blob/master/circuit/measurement%20circuit2.PNG)
 
 ## Calculating the junction temperature
 
