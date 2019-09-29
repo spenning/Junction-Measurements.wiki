@@ -1,4 +1,4 @@
-#PN Junction Equations
+# PN Junction Equations
 ![PN Equations](https://github.com/spenning/Junction-Measurements/blob/master/mathcad_model/parameter%20calculations%201.PNG)
 
 # Measuring the forward region
