@@ -5,7 +5,7 @@
 
 ## PN Junction Equations
 
-![PN Equations](https://github.com/spenning/Junction-Measurements/blob/master/mathcad_model/parameter%20calculations%201.PNG)
+![PN Equations](https://github.com/spenning/Junction-Measurements/blob/master/mathcad_model/parameter%20calculations%202.PNG)
 
 ## Calculating the junction temperature
 
